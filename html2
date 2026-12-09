@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi querido profesor</title>
+    <style>
+        html, body {
+            background-color: red;
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1, h2, p, ul, li, a {
+            color: white;
+        }
+        h1 {
+            font-size: 2.5rem;
+            border-bottom: 2px solid white;
+            padding-bottom: 10px;
+            margin-bottom: 24px;
+        }
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 30px;
+            margin-bottom: 12px;
+        }
+        p, ul {
+            font-size: 1.1rem;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 24px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            text-decoration: underline;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid white;
+            margin: 30px 0;
+        }
+        .uca-banner {
+            margin-top: 40px;
+            text-align: center;
+        }
+        .uca-banner a {
+            display: inline-block;
+            text-decoration: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s ease;
+        }
+        .uca-banner a:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+    <h1>Mi querido profesor</h1>
+
+    <h2>Descripción</h2>
+    <p>Este proyecto trata sobre el aprendizaje de herramientas informáticas aplicadas en el <strong>Máster de Dirección Turística</strong> de la <strong>Universidad de Cádiz</strong>.</p>
+
+    <hr>
+
+    <h2>Información del proyecto</h2>
+    <ul>
+        <li><strong>Autora:</strong> Chania Rodríguez Zamora</li>
+        <li><strong>Correo electrónico:</strong> <a href="mailto:chania.rodriguezzamora@alum.uca.es">chania.rodriguezzamora@alum.uca.es</a></li>
+        <li><strong>Fecha:</strong> 9 de diciembre de 2026</li>
+        <li><strong>Institución:</strong> Universidad de Cádiz (UCA)</li>
+    </ul>
+
+    <div class="uca-banner">
+        <a href="https://www.uca.es" target="_blank" rel="noopener noreferrer" title="Ir a la web oficial de la Universidad de Cádiz">
+            <svg width="420" height="110" viewBox="0 0 420 110" xmlns="http://www.w3.org/2000/svg">
+                <rect width="420" height="110" rx="10" fill="#ffffff"/>
+                <rect x="0" y="0" width="14" height="110" fill="#005596"/>
+                <circle cx="58" cy="55" r="28" fill="#005596"/>
+                <text x="58" y="61" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">UCA</text>
+                <text x="104" y="48" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#005596">Universidad de Cádiz</text>
+                <text x="104" y="72" font-family="Arial, sans-serif" font-size="13" fill="#444444">Haz clic aquí para visitar www.uca.es →</text>
+            </svg>
+        </a>
+    </div>
+</body>
+</html>
