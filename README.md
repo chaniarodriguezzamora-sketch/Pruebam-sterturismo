@@ -12,4 +12,4 @@ Este proyecto trata sobre el aprendizaje de herramientas informáticas aplicadas
 * **Correo electrónico:** [chania.rodriguezzamora@alum.uca.es](mailto:chania.rodriguezzamora@alum.uca.es)
 * **Fecha:** 9 de diciembre de 2026
 * **Institución:** Universidad de Cádiz (UCA)
-* Campus: Jerez de la Frontera 
+* **Campus:**:Jerez de la Frontera 
